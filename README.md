@@ -1,6 +1,6 @@
 # Sales Territory Trigger Event Scraper
 
-[![Trigger Event Scraper](https://github.com/mwjacobs3/TriggerEventSearch/actions/workflows/scraper.yml/badge.svg)](https://github.com/mwjacobs3/TriggerEventSearch/actions/workflows/scraper.yml)
+> **Credits:** This project is built and maintained by [Capvance](https://github.com/capvance). All credit for the design, development, and ongoing work on this project goes to Capvance.
 
 Monitor news sources for sales trigger events (CFO hires, M&A, acquisitions, funding) in your territory. Get alerts when potential opportunities arise.
 
@@ -270,6 +270,10 @@ python -m src.main --stats
 **Still seeing public companies:**
 - Set `APOLLO_API_KEY` secret in GitHub Actions
 - Apollo verifies public/private status before alerting
+
+## Credits
+
+This project is built and maintained by **[Capvance](https://github.com/capvance)**. All credit for the design, development, and ongoing improvements goes to the Capvance team.
 
 ## License
 
